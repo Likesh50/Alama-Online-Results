@@ -21,7 +21,7 @@ const CombinedComponent = () => {
   useEffect(() => {
     if (isLoggedIn) {
       // Sorting positions manually to show Champion, Winner, Runner, and Runner_1 first
-      const sortPositions = ['champion', 'winner', 'runner', 'runner_1'];
+      const sortPositions = ['Champion', 'Winner', 'Runner1', 'Runner2'];
 
       // Sorting data based on the custom order for positions
       const sortedData = data.sort((a, b) => {
